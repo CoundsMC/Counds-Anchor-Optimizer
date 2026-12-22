@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "counds_anchor_optimizer",
+	"version": "${version}",
+	"name": "Counds Anchor Optimizer",
+	"description": "Shows respawn anchor charges and explosions instantly, without waiting for the server.",
+	"authors": [
+		"Counds"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/counds_anchor_optimizer",
+		"issues": "https://discord.gg/UEENs6tp4f"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/counds_anchor_optimizer/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"me.counds.counds_anchor_optimizer.AnchorOptimizer"
+		]
+	},
+	"mixins": [
+		"counds_anchor_optimizer.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

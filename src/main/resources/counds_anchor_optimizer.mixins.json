@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "me.counds.counds_anchor_optimizer.Mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"AnchorRenderMixin",
+		"AnchorUpdateMixin",
+		"FeaturedServerMixin",
+		"RespawnAnchorMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
